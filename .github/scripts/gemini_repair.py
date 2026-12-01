@@ -94,8 +94,6 @@ def execute_local_test(spec_file):
     )
     return result.returncode == 0
 
-# ... [Keep your existing gather, call_gemini, and execute_local_test logic identical] ...
-
 def run_self_healing_loop():
     failed_batches = gather_failed_allure_contexts()
     if not failed_batches:

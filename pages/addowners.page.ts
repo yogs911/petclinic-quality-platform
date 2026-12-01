@@ -16,7 +16,7 @@ export class AddOwnersPage extends BasePage {
         this.addressInput = this.page.locator('#address');
         this.cityInput = this.page.locator('#city');
         this.telephoneInput = this.page.locator('#telephone');
-        this.addOwnerButton = this.page.locator('button:has-text("Add Owner")');
+        this.addOwnerButton = this.page.locator('button:has-text("Add New Owner")');
     }
 
     async goto(): Promise<void> {

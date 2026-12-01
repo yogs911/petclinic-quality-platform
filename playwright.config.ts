@@ -20,7 +20,7 @@ export default defineConfig({
   workers: process.env.CI ? 1 : undefined,
 
   use: {
-    baseURL: process.env.BASE_URL || 'http://localhost:8080',
+    baseURL: process.env.BASE_URL || 'http://petclinic.localhost:8080/',
     trace: 'on-first-retry',
     screenshot: 'only-on-failure',
   },
